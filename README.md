@@ -73,6 +73,7 @@ link to their source-available code for inclusion.
 - [paypal-checkout-components](https://github.com/paypal/paypal-checkout-components) - JavaScript integration for PayPal Button and PayPal Checkout
 - [react-native-payments](https://github.com/naoufal/react-native-payments) - for integrating payments like Apple Pay and Google Pay into your React Native app
 - [upi-intent](https://github.com/shambu2k/upi-intent) - Framework-agnostic JS/TS library for generating UPI app-specific deep links with Android and iOS fallbacks.
+- [imba-wallet-agent-mcp](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed OpenAPI 3.0.3 (`https://api-docs.imbawallet.com/agent`) and Streamable HTTP MCP servers for Ed25519 prepaid virtual Visa/Mastercard cards (Apple Pay/Google Pay, 3-D Secure), 150+ country travel eSIMs, ~20,000 gift cards, and KYT risk checks with zero crypto-withdrawal endpoints.
 
 ## ISO853
 - [iso-8583-socket-queue](https://github.com/juks/iso-8583-socket-queue) - Node.js powered ISO8583 gateway implementation for banking/fintech POS systems communication
